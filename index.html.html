@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>City of Kabankalan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* BODY BACKGROUND */
+        body {
+            background: url('4f8eedda-3ec0-448a-9534-c07ffab47307.png') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        /* DARK OVERLAY TO MAKE TEXT READABLE */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.3); /* slight dark overlay */
+            z-index: -1;
+        }
+
+        /* GRID LAYOUT */
+        .container {
+            display: grid;
+            grid-template-areas:
+                "header header"
+                "nav main"
+                "footer footer";
+            grid-template-columns: 1fr 3fr;
+            min-height: 100vh;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* HEADER */
+        header {
+            grid-area: header;
+            background-color: rgba(106, 13, 173, 0.8); /* semi-transparent purple */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        /* NAVIGATION / SIDEBAR */
+        nav {
+            grid-area: nav;
+            background-color: rgba(255,255,255,0.9); /* light background for sidebar */
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+            border-radius: 15px;
+            color: #000;
+        }
+
+        nav .nav-box {
+            background-color: #6a0dad; /* purple boxes */
+            color: white;
+            padding: 10px;
+            width: 100%;
+            max-width: 150px;
+            aspect-ratio: 1 / 1; /* square boxes */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        nav .nav-box:hover {
+            background-color: #8a2be2; /* lighter purple on hover */
+            transform: translateY(-3px);
+        }
+
+        /* MAIN CONTENT */
+        main {
+            grid-area: main;
+            background-color: rgba(255,255,255,0.85); /* semi-transparent white */
+            padding: 25px;
+            border-radius: 15px;
+            color: #000; /* readable text */
+        }
+
+        main h2 {
+            margin-bottom: 10px;
+        }
+
+        main p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        /* FOOTER */
+        footer {
+            grid-area: footer;
+            background-color: rgba(106, 13, 173, 0.8); /* semi-transparent purple */
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        /* MEDIA QUERY (MOBILE) */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-areas:
+                    "header"
+                    "main"
+                    "nav"
+                    "footer";
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav .nav-box {
+                margin: 5px;
+                width: 40%;
+                aspect-ratio: 1 / 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>City of Kabankalan</h1>
+        <p>Negros Occidental, Philippines</p>
+    </header>
+
+    <nav>
+        <div class="nav-box">Home</div>
+        <div class="nav-box">About</div>
+        <div class="nav-box">Tourism</div>
+        <div class="nav-box">Barangays</div>
+        <div class="nav-box">Contact</div>
+    </nav>
+
+    <main>
+        <h2>Welcome to Kabankalan City</h2>
+        <p>
+            Kabankalan City is one of the largest cities in Negros Occidental.
+            It is known for its agricultural lands, rich culture, and friendly people.
+        </p>
+        <p>
+            Kabankalan City is a large, 1st-class component city in Negros Occidental, Philippines,
+            known as the "Heartbeat of Southern Negros," serving as a regional economic hub and gateway,
+            famous for its Sinulog de Kabankalan festival, rich history linked to "bangkal" trees, 
+            and natural attractions like Mag-aso Falls. It's the second-largest city
+            in the province by population, with a blend of rural roots and growing urban development, 
+            offering a mix of culture, adventure, and local produce. 
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 City of Kabankalan</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
